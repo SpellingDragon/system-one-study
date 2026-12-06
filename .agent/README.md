@@ -2,7 +2,7 @@
 
 | 资产 | 说明 |
 |---|---|
-| `skills/`（git 子模块） | 指向 `SpellingDragon/skills` 的技能合集，本目录按子模块指针检出。其中的 `openspec-multilevel-planning/` 是多级变更规划-执行-验收方法论及其验收检查器；`mattpocock-skills/` 是该仓库对上游合集的引用，本仓不初始化它 |
+| `skills/`（git 子模块） | 指向 `SpellingDragon/skills` 的技能合集，本目录按子模块指针检出。其中的 `openspec-multilevel-planning/` 是多级变更规划-执行-验收方法论及其验收检查器；`mattpocock-skills/`、`x-api-skill/`、`cursor-plugins/` 是该仓库对第三方技能项目的引用，本仓不初始化它们 |
 | `agents/openspec-apply.md` | 子智能体定义（源自 `openspec init --tools qoder` 生成的用户级 agent 定义）：OpenSpec 变更实施专家，含自主决策规则；本项目每域实施均由它承担 |
 | `rules/common.md` | "One For All" 通用工程纪律（第〇层元规则 / 第一层操作纪律 / 第二层工程实测表）；frontmatter `alwaysApply: true`，宿主自动注入，供任何 coding agent 长期遵循；语言中立表述，不绑定具体仓库 |
 
