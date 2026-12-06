@@ -28,9 +28,9 @@
 
 ## .agent 资产清单与用法
 
-### `.agent/skills/openspec-multilevel-planning/`（v4）
+### `.agent/skills/openspec-multilevel-planning/`（git 子模块，真源 `SpellingDragon/skills`）
 
-本项目全流程所沉淀的规划-执行-验收方法论，三文件：
+本项目全流程所沉淀的规划-执行-验收方法论。`.agent/skills` 整体是指向 `SpellingDragon/skills` 的 git 子模块，更新走子模块指针；除下列三份方法论文档外，该技能还带可执行的验收检查器与自测（`scripts/`、`tests/`）：
 
 | 文件 | 用途 | 何时读 |
 |---|---|---|
